@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+header {
+    background-color: #fff;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    width: 100px;
+    height: 30px;
+}
+
+.search-bar {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 40%;
+}
+
+.search-bar:hover {
+    border: 1px solid #aaa;
+}
+
+.search-button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.search-button:hover {
+    background-color: #3e8e41;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.video-container {
+    width: 80%;
+    margin: 20px 0;
+}
+
+.video {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.video-info {
+    padding: 20px;
+}
+
+.video-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.video-description {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.video-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.video-view-count {
+    font-size: 18px;
+    color: #666;
+}
+
+.video-like-count {
+    font-size: 18px;
+    color: #666;
+    margin-left: 20px;
+}
+
+.video-comment-count {
+    font-size: 18px;
+    color: #666;
+    margin-left: 20px;
+}
+
+.comments {
+    padding: 20px;
+}
+
+.comment {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.comment-author {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.comment-text {
+    font-size: 18px;
+    color: #666;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 768px) {
+    main {
+        padding: 10px;
+    }
+
+    .video-container {
+        width: 90%;
+    }
+
+    .video {
+        height: 300px;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    header {
+        padding: 10px;
+    }
+
+    .search-bar {
+        width: 60%;
+    }
+
+    .video {
+        height: 200px;
+    }
+}
